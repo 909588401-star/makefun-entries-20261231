@@ -1,0 +1,6 @@
+{
+  "entrypoint": "main.py",
+  "command": "python3 main.py",
+  "language": "python",
+  "contest": "Your Bus Drove Right Past Your Stop - One-Sentence Excuse"
+}
