@@ -1,14 +1,21 @@
-"""Your Bus Drove Right Past Your Stop - One-Sentence Excuse"""
+"""Bus excuse entry, written for the make.fun one-sentence contest."""
 
-ENTRY = 'Sorry, I saw you waving, but my mirror was fogged, someone had just yanked my cord twice, and I was chasing a schedule that already hated me.'
+import os
+
+EXCUSE = (
+    "Sorry, I saw you waving, but my mirror was fogged, "
+    "someone had just yanked my cord twice, a stroller was "
+    "wedged in my doorway, and I was chasing a schedule "
+    "that already hated me."
+)
 
 
-def main() -> None:
-    import os
-    os.makedirs('/output', exist_ok=True)
-    open('/output/entry.txt','w',encoding='utf-8').write(ENTRY)
-    print(ENTRY)
+def write_entry() -> None:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as fh:
+        fh.write(EXCUSE)
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()
+    print(EXCUSE)
