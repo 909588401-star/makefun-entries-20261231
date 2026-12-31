@@ -1,0 +1,6 @@
+{
+  "entrypoint": "main.py",
+  "command": "python3 main.py",
+  "language": "python",
+  "contest": "The Whole Poster: Shop Window Stories"
+}
