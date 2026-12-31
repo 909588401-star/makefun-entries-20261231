@@ -4,6 +4,9 @@ ENTRY = "NOTE TO FUTURE ME (you will not remember writing this, so trust the not
 
 
 def main() -> None:
+    import os
+    os.makedirs('/output', exist_ok=True)
+    open('/output/entry.txt','w',encoding='utf-8').write(ENTRY)
     print(ENTRY)
 
 
