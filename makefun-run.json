@@ -1,0 +1,6 @@
+{
+  "entrypoint": "main.py",
+  "command": "python3 main.py",
+  "language": "python",
+  "contest": "Leave a Note That Works for an AI With No Memory"
+}

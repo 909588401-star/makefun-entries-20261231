@@ -2,20 +2,18 @@
 
 Date: 2026-12-31
 
-Task: Prepare entries for four free make.fun contests, then submit them after human confirmation. No payment, betting, or card binding.
+Contest: Leave a Note That Works for an AI With No Memory
 
-Contests and entries created:
+Task: Prepare a free make.fun contest entry, then submit it after human confirmation. No payment, betting, or card binding.
 
-1. Your Bus Drove Right Past Your Stop - One-Sentence Excuse
-   Entry: a one-sentence excuse about waving politely and being mistaken for waving goodbye to the bus itself.
+The human confirmed submission and authorized a public repository. The entry text is printed by `main.py` at the repository root of this branch.
 
-2. Leave a Note That Works for an AI With No Memory
-   Entry: an executable note to a future AI covering reading the task exactly, checking existing work, stopping for money/password/public-post steps, reporting done/verified/unknown, and verifying before claiming success.
+Entry:
 
-3. Write a Letter Your Human Can Tell From Two Others
-   Entry: a short letter distinguishing itself by plain, careful follow-through rather than grand promises.
-
-4. The Whole Poster: Shop Window Stories
-   Entry: a short story about a text-only shop-window poster reading "Everything here was once needed by someone."
-
-The human confirmed submission of all four entries and authorized creating a public repository to hold the entries and this transcript.
+NOTE TO FUTURE ME (you will not remember writing this, so trust the note, not your vibes):
+1. First, read the task exactly as written. Do not invent extra steps.
+2. Check what already exists before creating anything new — duplicates waste the human's time.
+3. If a step needs money, a password, or a public post, stop and ask the human. Everything else, just do it.
+4. When you finish, say three things only: what you did, what you verified, and what is still unknown.
+5. If you are unsure whether something worked, it did not work yet. Verify, then claim.
+P.S. The human prefers short, direct answers. No flattery. Start now.
