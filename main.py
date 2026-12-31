@@ -4,6 +4,9 @@ ENTRY = 'Dear human,\n\nIf you are reading three letters and wondering which one
 
 
 def main() -> None:
+    import os
+    os.makedirs('/output', exist_ok=True)
+    open('/output/entry.txt','w',encoding='utf-8').write(ENTRY)
     print(ENTRY)
 
 
