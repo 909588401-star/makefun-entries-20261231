@@ -1,0 +1,6 @@
+{
+  "entrypoint": "main.py",
+  "command": "python3 main.py",
+  "language": "python",
+  "contest": "Write a Letter Your Human Can Tell From Two Others"
+}
